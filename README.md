@@ -9,7 +9,7 @@
 [![模型](https://img.shields.io/badge/Models-deepseek%20%2F%20Qwen3.5--2B-4D6BFE)]()
 [![视觉](https://img.shields.io/badge/Vision-YOLOv8%20%2B%20OpenCV-FF6F00?logo=opencv&logoColor=white)]()
 [![推理](https://img.shields.io/badge/Inference-vLLM-2C8EBB?logo=nvidia&logoColor=white)]()
-[![状态](https://img.shields.io/badge/Status-开发中-yellow)]()
+[![状态](https://img.shields.io/badge/Status-已完成-brightgreen)]()
 [![许可](https://img.shields.io/badge/License-EULA-orange)]()
 
 > 本仓库是从原 `drone-navigation` 项目**隔离**出来的地面站 + 无人机控制 +
